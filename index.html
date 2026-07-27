@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FDE & Agentic AI Engineer — Free Certifications Roadmap</title>
+<meta name="description" content="Free certifications roadmap for Forward Deployed Engineers and Agentic AI Engineers — links, requirements, and a 12-week plan.">
+<style>
+  :root{
+    --bg:#0b0f1a; --card:#131a2b; --card2:#1a2338; --border:#263254;
+    --text:#e8ecf6; --muted:#9aa7c7; --accent:#6ea8fe; --accent2:#7ef0c0;
+    --gold:#ffd166; --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,-apple-system,sans-serif;line-height:1.6}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header{padding:64px 0 40px;text-align:center;background:radial-gradient(ellipse at top,#16213c 0%,var(--bg) 70%)}
+  header h1{font-size:clamp(1.6rem,4vw,2.6rem);margin-bottom:12px}
+  header h1 span{color:var(--accent)}
+  header p{color:var(--muted);max-width:680px;margin:0 auto 20px}
+  .progress-pill{display:inline-block;background:var(--card);border:1px solid var(--border);border-radius:999px;padding:8px 20px;font-size:.95rem}
+  .progress-pill b{color:var(--accent2)}
+  .bar{height:8px;background:var(--card2);border-radius:99px;max-width:420px;margin:14px auto 0;overflow:hidden}
+  .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .4s}
+  nav{position:sticky;top:0;z-index:10;background:rgba(11,15,26,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+  nav .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px 20px}
+  nav a{color:var(--muted);text-decoration:none;padding:7px 14px;border-radius:8px;white-space:nowrap;font-size:.92rem}
+  nav a:hover{background:var(--card);color:var(--text)}
+  section{padding:44px 0}
+  h2{font-size:1.5rem;margin-bottom:6px}
+  .sub{color:var(--muted);margin-bottom:24px}
+  .tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:3px 10px;border-radius:99px;margin-bottom:10px}
+  .tag.free{background:#123526;color:var(--accent2)}
+  .tag.paid{background:#3a2b12;color:var(--gold)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
+  .card:hover{transform:translateY(-3px);border-color:var(--accent)}
+  .card h3{font-size:1.08rem;margin-bottom:8px}
+  .card p{font-size:.9rem;color:var(--muted);flex:1}
+  .meta{font-size:.82rem;color:var(--muted);margin:10px 0;border-left:3px solid var(--border);padding-left:10px}
+  .meta b{color:var(--text)}
+  .card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:10px}
+  .btn{background:var(--accent);color:#0b0f1a;font-weight:600;text-decoration:none;padding:8px 16px;border-radius:8px;font-size:.88rem}
+  .btn:hover{filter:brightness(1.1)}
+  label.done{display:flex;align-items:center;gap:6px;font-size:.82rem;color:var(--muted);cursor:pointer;user-select:none}
+  input[type=checkbox]{width:16px;height:16px;accent-color:var(--accent2);cursor:pointer}
+  .card.checked{border-color:var(--accent2);opacity:.75}
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--radius);overflow:hidden;font-size:.92rem}
+  th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--border)}
+  th{background:var(--card2);color:var(--accent)}
+  tr:last-child td{border-bottom:none}
+  .note{background:var(--card2);border:1px solid var(--border);border-radius:var(--radius);padding:18px 22px;font-size:.92rem;color:var(--muted)}
+  .note b{color:var(--gold)}
+  footer{padding:36px 0;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--border);margin-top:30px}
+  @media(max-width:600px){header{padding:44px 0 30px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Free Certifications Roadmap<br><span>Forward Deployed Engineer & Agentic AI Engineer</span></h1>
+    <p>A Forward Deployed Engineer builds, deploys, and adapts AI systems directly with customers. This roadmap covers every worthwhile <b>free</b> certification, with links, requirements, and a 12-week plan. Check items off — progress is saved in your browser.</p>
+    <div class="progress-pill">Progress: <b id="count">0 / 9</b> completed</div>
+    <div class="bar"><i id="fill"></i></div>
+  </div>
+</header>
+
+<nav><div class="wrap">
+  <a href="#tier1">Tier 1 — Core</a>
+  <a href="#tier2">Tier 2 — Supporting</a>
+  <a href="#paid">Paid FDE Certs</a>
+  <a href="#plan">12-Week Plan</a>
+  <a href="#hired">Getting Hired</a>
+</div></nav>
+
+<section id="tier1"><div class="wrap">
+  <h2>Tier 1 — Core Free Certifications</h2>
+  <p class="sub">Do these first. Free course + free certificate, directly relevant to FDE/agentic AI work.</p>
+  <div class="grid">
+
+    <div class="card" data-id="hf">
+      <span class="tag free">Free + Certificate</span>
+      <h3>Hugging Face AI Agents Course</h3>
+      <p>The most-cited free agentic AI credential. Build real agents with smolagents, LangGraph, and LlamaIndex; publish a final agent project.</p>
+      <div class="meta"><b>Requires:</b> basic Python, free HF account · <b>Time:</b> ~6–8 wks @ 3–4 hrs/wk</div>
+      <div class="foot"><a class="btn" href="https://huggingface.co/learn/agents-course/unit0/introduction" target="_blank" rel="noopener">Enroll</a><label class="done"><input type="checkbox">Done</label></div>
+    </div>
+
+    <div class="card" data-id="anthropic">
+      <span class="tag free">Free + Certificate</span>
+      <h3>Anthropic Academy</h3>
+      <p>~20 free courses with official Anthropic certificates: Claude API, MCP (Model Context Protocol), Claude Code, and agent skills — core FDE tooling.</p>
+      <div class="meta"><b>Requires:</b> email signup only · <b>Time:</b> self-paced</div>
+      <div class="foot"><a class="btn" href="https://anthropic.skilljar.com/" target="_blank" rel="noopener">Enroll</a><label class="done"><input type="checkbox">Done</label></div>
+    </div>
+
+    <div class="card" data-id="msft">
+      <span class="tag free">Free + Badges</span>
+      <h3>Microsoft — AI Agents for Beginners</h3>
+      <p>Open curriculum on agent fundamentals, Semantic Kernel, AutoGen, and Azure AI patterns. Pair with free Microsoft Learn badges.</p>
+      <div class="meta"><b>Requires:</b> none (Python helpful) · <b>Time:</b> ~2–3 wks</div>
+      <div class="foot"><a class="btn" href="https://github.com/microsoft/ai-agents-for-beginners" target="_blank" rel="noopener">Start</a><label class="done"><input type="checkbox">Done</label></div>
+    </div>
+
+    <div class="card" data-id="kaggle">
+      <span class="tag free">Free + Badge</span>
+      <h3>Kaggle × Google — GenAI / Agents Intensive</h3>
+      <p>Hands-on intensives on prompting, embeddings, agents, and GenAI ops on the Gemini stack, with labs and a capstone.</p>
+      <div class="meta"><b>Requires:</b> free Kaggle account · <b>Time:</b> ~1 wk intensive</div>
+      <div class="foot"><a class="btn" href="https://www.kaggle.com/learn" target="_blank" rel="noopener">Enroll</a><label class="done"><input type="checkbox">Done</label></div>
+    </div>
+
+    <div class="card" data-id="gcloud">
+      <span class="tag free">Free Skill Badges</span>
+      <h3>Google Cloud Skills Boost</h3>
+      <p>GenAI and Vertex AI agent skill badges with hands-on labs. Intro paths are free; watch for credit promos on advanced labs.</p>
+      <div class="meta"><b>Requires:</b> Google account · <b>Time:</b> per badge, hours</div>
+      <div class="foot"><a class="btn" href="https://www.cloudskillsboost.google/" target="_blank" rel="noopener">Enroll</a><label class="done"><input type="checkbox">Done</label></div>
+    </div>
+
+  </div>
+</div></section>
+
+<section id="tier2"><div class="wrap">
+  <h2>Tier 2 — Supporting Free Credentials</h2>
+  <p class="sub">Round out fundamentals, enterprise exposure, and quick LinkedIn wins.</p>
+  <div class="grid">
+
+    <div class="card" data-id="ibm">
+      <span class="tag free">Free Badges</span>
+      <h3>IBM SkillsBuild</h3>
+      <p>Free Credly digital badges in AI fundamentals and GenAI. IBM's RAG & Agentic AI cert on Coursera needs payment — or Coursera financial aid, which is often granted.</p>
+      <div class="meta"><b>Requires:</b> free account · <b>Time:</b> self-paced</div>
+      <div class="foot"><a class="btn" href="https://skillsbuild.org/" target="_blank" rel="noopener">Enroll</a><label class="done"><input type="checkbox">Done</label></div>
+    </div>
+
+    <div class="card" data-id="dlai">
+      <span class="tag free">Free Short Courses</span>
+      <h3>DeepLearning.AI Short Courses</h3>
+      <p>Free short courses on LangChain, LangGraph, CrewAI, AutoGen, RAG, function calling, and evals — the exact FDE toolbox.</p>
+      <div class="meta"><b>Requires:</b> free account · <b>Time:</b> 1–2 hrs each</div>
+      <div class="foot"><a class="btn" href="https://www.deeplearning.ai/courses" target="_blank" rel="noopener">Browse</a><label class="done"><input type="checkbox">Done</label></div>
+    </div>
+
+    <div class="card" data-id="sf">
+      <span class="tag free">Free Badges</span>
+      <h3>Salesforce Trailhead — Agentblazer</h3>
+      <p>Free Agentforce trails, badges, and a free developer org for hands-on enterprise agent building. (The Agentforce Specialist exam itself now costs $200.)</p>
+      <div class="meta"><b>Requires:</b> free Trailhead account · <b>Time:</b> self-paced</div>
+      <div class="foot"><a class="btn" href="https://trailhead.salesforce.com/" target="_blank" rel="noopener">Enroll</a><label class="done"><input type="checkbox">Done</label></div>
+    </div>
+
+    <div class="card" data-id="helsinki">
+      <span class="tag free">Free + Certificate</span>
+      <h3>Elements of AI — Univ. of Helsinki</h3>
+      <p>Respected AI fundamentals certificate. No math or coding required — a quick, credible LinkedIn addition.</p>
+      <div class="meta"><b>Requires:</b> nothing · <b>Time:</b> ~30 hrs total</div>
+      <div class="foot"><a class="btn" href="https://www.elementsofai.com/" target="_blank" rel="noopener">Enroll</a><label class="done"><input type="checkbox">Done</label></div>
+    </div>
+
+  </div>
+</div></section>
+
+<section id="paid"><div class="wrap">
+  <h2>FDE-Branded Certifications (Paid — for awareness)</h2>
+  <p class="sub">Skip unless an employer asks; the free stack plus projects carries more weight.</p>
+  <div class="grid">
+    <div class="card">
+      <span class="tag paid">Paid</span>
+      <h3>ADaSci — Certified Forward Deployed Engineer (CFDE)</h3>
+      <p>~30-hour program on customer-centric engineering and production deployment; CFDAS is the 60-hour agentic follow-on.</p>
+      <div class="foot"><a class="btn" href="https://adasci.org/certifications/certified-forward-deployed-engineer-cfde" target="_blank" rel="noopener">Details</a></div>
+    </div>
+    <div class="card">
+      <span class="tag paid">Paid</span>
+      <h3>GSDC — Certified Forward Deployed Engineer</h3>
+      <p>13-module syllabus: production Python, APIs, LLMs, RAG, agentic workflows, cloud deployment, client engagement.</p>
+      <div class="foot"><a class="btn" href="https://www.gsdcouncil.org/certified-forward-deployed-engineer" target="_blank" rel="noopener">Details</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="plan"><div class="wrap">
+  <h2>Suggested 12-Week Plan</h2>
+  <p class="sub">Certificates in sequence, projects in parallel.</p>
+  <table>
+    <tr><th>Weeks</th><th>Focus</th></tr>
+    <tr><td>1–2</td><td>Elements of AI + Anthropic Academy AI Fluency — quick certificates for LinkedIn</td></tr>
+    <tr><td>3–8</td><td>Hugging Face Agents Course (main effort) + DeepLearning.AI short courses alongside</td></tr>
+    <tr><td>5–8</td><td>Anthropic Academy developer track: Claude API + MCP</td></tr>
+    <tr><td>9–10</td><td>Microsoft AI Agents for Beginners + Google Cloud Skills Boost badges</td></tr>
+    <tr><td>11–12</td><td>Kaggle intensive capstone + build & publicly deploy 1–2 portfolio agent projects</td></tr>
+  </table>
+</div></section>
+
+<section id="hired"><div class="wrap">
+  <h2>What FDE Employers Actually Screen For</h2>
+  <div class="note">
+    <b>Certificates get you noticed; these get you hired:</b> two or three deployed agent projects on GitHub (a RAG app, a multi-agent workflow, an MCP server), comfort with one cloud platform, and evidence of customer-facing communication — demos, write-ups, blog posts. Pair every certificate above with a small public project using what it taught.
+  </div>
+</div></section>
+
+<footer><div class="wrap">Compiled July 2026 · All listed programs verified free at time of writing — always confirm on the official site.</div></footer>
+
+<script>
+(function(){
+  var KEY='fde-cert-progress';
+  var cards=document.querySelectorAll('.card[data-id]');
+  var saved={};
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+  function refresh(){
+    var done=0;
+    cards.forEach(function(c){if(c.querySelector('input').checked){done++;c.classList.add('checked')}else{c.classList.remove('checked')}});
+    document.getElementById('count').textContent=done+' / '+cards.length;
+    document.getElementById('fill').style.width=(done/cards.length*100)+'%';
+  }
+  cards.forEach(function(c){
+    var id=c.dataset.id, box=c.querySelector('input');
+    box.checked=!!saved[id];
+    box.addEventListener('change',function(){
+      saved[id]=box.checked;
+      try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}
+      refresh();
+    });
+  });
+  refresh();
+})();
+</script>
+</body>
+</html>
